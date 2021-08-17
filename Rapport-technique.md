@@ -62,6 +62,7 @@ nous attribuons le nom par défaut de l'application via la variable todo : `var 
 Dans le cas présent on parle des vues et donc des onglets `All` `Active` et `Completed` de l'application
 
 ### controller.js
+L'objectif global de ce fichier est de faire interagir le fichier `model.js` et `view.js`. 
 
 - `setView`: Affichage de la vue en fonction de l'état sélectionner par l'utilisateur.
 - `showAll`: Affichage de l'ensemble des tâches.
