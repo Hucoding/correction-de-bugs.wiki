@@ -14,7 +14,7 @@ _Source : developpez.com_
 Le langage dominant utilisé dans ce projet est le célèbre Javascript. En terme de Framework nous utilisons Jasmine pour effectuer l'ensemble de nos test unitaires.
 
 ![Jasmine logo](https://miro.medium.com/max/1352/1*4deASSS8X3i5_G0zBiYXDA.png)
-![js logo](https://fr.wikipedia.org/wiki/JavaScript#/media/Fichier:Unofficial_JavaScript_logo_2.svg)
+![js logo](https://miro.medium.com/max/1400/1*S-nV902O1yWwpFbxn0P_xA.png)
 
 ## Organisation des fichiers
 
