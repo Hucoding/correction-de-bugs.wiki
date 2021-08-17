@@ -88,6 +88,8 @@ Il regroupe toutes les différentes actions possibles de l'utilisateur sur les t
 Ce fichier est un fichier d'aide
 
 ### model.js
+Ce fichier permets de gérer les tâches dans le `localStorage` notamment pour la création, récupération et mise à jours des données.
+
 
 
 ### store.js
