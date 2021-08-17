@@ -124,12 +124,12 @@ Ce fichier permets l'affichage des éléments par rapports au fichier `template.
 
 - `View.prototype.render` : Lancement d'une méthode en fonction des paramètres envoyés.
 
-- `showEntries` : permet d'afficher les todos.
-- `removeItem` : permet d'enlever un todo.
-- `updateElementCount` : met à jour le nombre de todos. ("X items left")
-- `clearCompletedButton` : toggle (switch) le bouton Clear completed.
-- `contentBlockVisibility` : toggle (switch) le "footer" de la todo-list (quand il y a des todos ou non)
-- `toggleAll` : Sélectionne tous les éléments.
+- `showEntries` : Affichage d'une tâche.
+- `removeItem` : Suppression d'une tâche.
+- `updateElementCount` : Mise à jours du nombre de tâche.
+- `clearCompletedButton` : Affiche où non le bouton Clear completed.
+- `contentBlockVisibility` : Affiche où non le "footer" de la todolist (Qu'il y ai des tâches inscrite ou non)
+- `toggleAll` : Prends tous les éléments.
 - `setFilter` : Permet de switch l'affichage des filtres.
 - `clearNewTodo` : Retire le texte du nouveau todo-list.
 - `elementComplete` : Permet de switch l'affichage d'un todo complété.
