@@ -34,7 +34,7 @@ Le langage dominant utilisé dans ce projet est le célèbre [Javascript](https:
 ## Installation du projet
 
 1) Deux solutions s'offre à vous :
-      - Vous pouvez cloner le fichier directement via ce lien : [https://github.com/Hucoding/correction-de-bugs.git](https://github.com/Hucoding/correction-de-bugs.git)
+      - Vous pouvez cloner le fichier directement via ce lien : [**https://github.com/Hucoding/correction-de-bugs.git**](https://github.com/Hucoding/correction-de-bugs.git)
         vous pouvez directement taper dans le terminal la commande suivante pour procéder au clonage du projet 
         `git clone https://github.com/Hucoding/correction-de-bugs.git`
       - Où directement télécharger le fichier zip [**ici**](https://github.com/Hucoding/correction-de-bugs/archive/refs/heads/master.zip)
