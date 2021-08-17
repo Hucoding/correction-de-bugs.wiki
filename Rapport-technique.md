@@ -54,6 +54,9 @@ Il à pour rôle d'initialiser l'application, mais aussi de gérer la mise à jo
 
 Dans cette fonction `Todo()` vous remarquerez que chaque fonctions principal des différents fichiers du dossier Js sont appelés.
 
+nous attribuons le nom par défaut de l'application via la variable todo : `var todo = new Todo('**todos-vanillajs**');`
+
+
 `function setView(){...} //Gère le chargement de la vue`
 
 ### controller.js
