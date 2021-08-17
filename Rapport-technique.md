@@ -10,3 +10,21 @@ Dans notre cas le modèle fait référence à l'accès au données (au localStor
 _Source : developpez.com_
 
 ## Organisation des fichiers
+
+|
+│ index.html // fichier lu par le navigateur
+│
+├─── js // contient le cœur de l'application
+│       app.js
+│       controller.js
+│       helpers.js
+│       model.js
+│       store.js
+│       template.js
+│       view.js
+│
+├─── node_modules // contient diverses librairies & frameworks
+│
+└─── test // contient les tests unitaires, utilisés par le framework Jasmine
+        ControllerSpec.js
+        SpecRunner.html
