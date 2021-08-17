@@ -11,7 +11,7 @@ _Source : developpez.com_
 
 ## Organisation des fichiers
 
-- Js 
+- Js (Ce dossier représente le moteur de l'application)
    -  app.js
    -  controller.js
    -  helpers.js
@@ -19,13 +19,11 @@ _Source : developpez.com_
    -  store.js
    -  template.js
    -  view.js
-- node_modules 
-- test 
+- node_modules (Ce dossier contient l'ensemble des librairies et frameworks)
+- test (Comme son nom l'indique c'est ici que se trouve l'ensemble des tests unitaires gérer par le framework jasmine)
    - ControllerSpec.js
    - SpecRunner.html
-
-
-
+- index.html (Page d'acceuil, lu par le navigateur de l'utilisateur)
 
 
 
