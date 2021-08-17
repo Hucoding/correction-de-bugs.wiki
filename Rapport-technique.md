@@ -9,6 +9,8 @@ Dans notre cas le modèle fait référence à l'accès au données (au localStor
 
 _Source : developpez.com_
 
+## Langage & Frameworks 
+
 ## Organisation des fichiers
 
 - Js (Ce dossier représente le moteur de l'application)
