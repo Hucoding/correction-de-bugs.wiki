@@ -123,7 +123,6 @@ Création d'un template HTML par défaut pour chaque tâche.
 Ce fichier permets l'affichage des éléments par rapports au fichier `template.js` ainsi que des données récupérées via le fichier `controller.js` qui elles mêmes sont lues par le fichier `model.js`.
 
 - `View.prototype.render` : Lancement d'une méthode en fonction des paramètres envoyés.
-
 - `showEntries` : Affichage d'une tâche.
 - `removeItem` : Suppression d'une tâche.
 - `updateElementCount` : Mise à jours du nombre de tâche.
@@ -132,8 +131,7 @@ Ce fichier permets l'affichage des éléments par rapports au fichier `template.
 - `toggleAll` : Prends tous les éléments.
 - `setFilter` : Permet de switch l'affichage des filtres.
 - `clearNewTodo` : Retire le texte du nouveau todo-list.
-- `elementComplete` : Permet de switch l'affichage d'un todo complété.
+- `elementComplete` : Permet de changer l'affichage d'une tâche complétée.
 - `editItem` : Permet de gérer l'affichage d'un todo en cours de modification.
 - `editItemDone` : Gère l'affichage d'un todo modifié terminé.
-
 - `View.prototype.bind` : Attache des évènements addEventListener aux éléments pour effectuer la mise à jour de la vue
