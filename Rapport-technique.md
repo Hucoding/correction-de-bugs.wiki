@@ -90,12 +90,12 @@ Ce fichier est un fichier d'aide
 ### model.js
 Ce fichier permets de gérer les tâches dans le `localStorage` notamment pour la création, récupération et mise à jours des données.
 
-- `create`: Création d'une tâche via un `model`
-- `read`: Permet de récupérer un, ou pluseiurs todos
-- `update`: Met à jour le todo
-- `remove`: Permet de supprimer un todo du stockage
-- `removeAll`: Permet de supprimer tous les todos du stockage
-- `getCount`: Permet de compter tous les todos en fonction de leur statut
+- `create`: Création d'une tâche via un `model`.
+- `read`: Récupération de une, ou plusieurs tâches.
+- `update`: Mettre à jour une tâche.
+- `remove`: Supprimer une tâche du stockage.
+- `removeAll`: Supprimer toutes les tâches du stockage.
+- `getCount`: Compte toutes les tâches en fonction de leur status.
 
 ### store.js
 
