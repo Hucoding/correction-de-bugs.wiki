@@ -114,4 +114,6 @@ Création d'un template HTML par défaut pour chaque tâche.
 - `clearCompletedButton`: Affiche ou n'affiche pas le bouton `Clear completed` en fonction du status de 'la' où des tâche(s).
 
 ### view.js
+Ce fichier permets l'affichage des éléments par rapports au fichier `template.js` ainsi que des données récupérées via le fichier `controller.js` qui elles mêmes sont lues par le fichier `model.js`.
+
 
