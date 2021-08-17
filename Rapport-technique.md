@@ -39,8 +39,8 @@ Le langage dominant utilisé dans ce projet est le célèbre Javascript. En term
         `git clone https://github.com/Hucoding/correction-de-bugs.git`
       - Où directement télécharger le fichier zip [**ici**](https://github.com/Hucoding/correction-de-bugs/archive/refs/heads/master.zip)
 
-2)
+2) Tapez la commande `npm install` pour installer l'ensemble des fichiers Jasmine.
 
-
+3) cliquez sur `index.html` pour ouvrir le projet dans votre navigateur.
 
 
