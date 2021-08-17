@@ -132,6 +132,6 @@ Ce fichier permets l'affichage des éléments par rapports au fichier `template.
 - `setFilter` : Permet de switch l'affichage des filtres.
 - `clearNewTodo` : Retire le texte du nouveau todo-list.
 - `elementComplete` : Permet de changer l'affichage d'une tâche complétée.
-- `editItem` : Permet de gérer l'affichage d'un todo en cours de modification.
-- `editItemDone` : Gère l'affichage d'un todo modifié terminé.
+- `editItem` : Gère l'affichage d'une tâche en cours de modification.
+- `editItemDone` : Gère l'affichage d'une tâche modifiée et terminée.
 - `View.prototype.bind` : Attache des évènements addEventListener aux éléments pour effectuer la mise à jour de la vue
