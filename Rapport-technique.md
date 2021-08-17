@@ -63,10 +63,10 @@ Dans le cas présent on parle des vues et donc des onglets `All` `Active` et `Co
 
 ### controller.js
 
-- `setView`: Détermine la vue en fonction de l'état choisi 
-- `showAll`: Affiche tous les todos
-- `showActive`: Affiche les todos qui ont pour caractéristique {completed: false}, donc les todos actifs.
-- `showCompleted`: Inversement, avec {completed: true}
+- `setView`: Affichage de la vue en fonction de l'état sélectionner par l'utilisateur
+- `showAll`: Affichage de l'ensemble des tâches
+- `showActive`: Affichage des tâches qui ont pour paramètre `{completed: false}`, soit les tâches actives.
+- `showCompleted`: Affichage des tâches qui ont pour paramètre `{completed: true}`, donc les tâches inactives.
 - `addItem`: Permet d'ajouter un todo, si celui-ci n'est pas vide
 - `editItem`: Permet de modifier l'intitulé d'un todo
 - `editItemSave`: Ré-enregistre le nouveau todo modifié
