@@ -58,7 +58,7 @@ Il à pour rôle d'initialiser l'application, mais aussi de gérer la mise à jo
   this.controller = new app.Controller(this.model, this.view);
 }`
 
-Dans cette fonction `Todo()` vous remarquerez que chaque fonctions fonctions principal des différents fichiers du dossier Js sont appelés.
+Dans cette fonction `Todo()` vous remarquerez que chaque fonctions principal des différents fichiers du dossier Js sont appelés.
 
 `function setView(){...} //Gère le chargement de la vue`
 
