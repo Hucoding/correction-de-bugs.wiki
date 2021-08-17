@@ -7,6 +7,6 @@ Dans notre cas le modèle fait référence à l'accès au données (au localStor
 ### Schéma : 
 ![schéma mvc](https://miro.medium.com/max/4800/1*-y_ywZ-ar30yVOQz93lrSg.png)
 
-Source : developpez.com
+_Source : developpez.com_
 
 
