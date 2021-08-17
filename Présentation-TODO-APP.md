@@ -7,6 +7,8 @@ Dans ce projet il était en effet demander de reprendre certaines parties du cod
 
 Nous devions également apporter de nouveaux tests, nous pourrons également voir l'importance de ces tests avant une éventuelle mise en production.  
 
+En dernière partie nous analyserons le projet afin de déterminé les possibilités d'optimisation.
+
 
 
 
