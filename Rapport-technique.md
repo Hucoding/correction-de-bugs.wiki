@@ -98,7 +98,7 @@ Ce fichier permets de gérer les tâches dans le `localStorage` notamment pour l
 - `getCount`: Compte toutes les tâches en fonction de leur status (active ou completed).
 
 ### store.js
-
+Création ou récupération de la base de donnée `localStorage`
 
 ### template.js
 
