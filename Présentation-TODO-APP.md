@@ -9,7 +9,13 @@ Nous devions également apporter de nouveaux tests, nous pourrons également voi
 
 En dernière partie nous analyserons le projet afin de déterminé les possibilités d'optimisation.
 
+## Sommaire :
 
+La documentation du projet se découpe en plusieurs parties :
+- le rapport non technique 
+- le rapport technique
+- Les modifications 
+- l'audit
 
 
 
