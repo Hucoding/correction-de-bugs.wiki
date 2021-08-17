@@ -59,6 +59,8 @@ nous attribuons le nom par défaut de l'application via la variable todo : `var 
 
 `function setView(){...} //Gère le chargement de la vue`
 
+Dans le cas présent on parle des vues et donc des onglets `All` `Active` et `Completed` de l'application
+
 ### controller.js
 ### helpers.js
 ### model.js
