@@ -46,3 +46,10 @@ Le langage dominant utilisé dans ce projet est le célèbre [Javascript](https:
 
 ## Documentation des fichiers du dossier principal **Js**
 
+### app.js
+### controller.js
+### helpers.js
+### model.js
+### store.js
+### template.js
+### view.js
