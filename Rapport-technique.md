@@ -33,11 +33,11 @@ Le langage dominant utilisé dans ce projet est le célèbre Javascript. En term
 
 ## Installation
 
-1) - Deux solutions s'offre à vous,
+1) Deux solutions s'offre à vous :
       - Vous pouvez cloner le fichier directement via ce lien : [https://github.com/Hucoding/correction-de-bugs.git](https://github.com/Hucoding/correction-de-bugs.git)
-      - Où directement télécharger le fichier zip : 
+      - Où directement télécharger le fichier zip [ici](https://github.com/Hucoding/correction-de-bugs/archive/refs/heads/master.zip)
 
-2) -
+2)
 
 
 
