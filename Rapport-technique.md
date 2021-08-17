@@ -63,21 +63,21 @@ Dans le cas présent on parle des vues et donc des onglets `All` `Active` et `Co
 
 ### controller.js
 
-`setView`: Détermine la vue en fonction de l'état choisi
-`showAll`: Affiche tous les todos
-`showActive`: Affiche les todos qui ont pour caractéristique {completed: false}, donc les todos actifs.
-`showCompleted`: Inversement, avec {completed: true}
-`addItem`: Permet d'ajouter un todo, si celui-ci n'est pas vide
-`editItem`: Permet de modifier l'intitulé d'un todo
-`editItemSave`: Ré-enregistre le nouveau todo modifié
-`editItemCancel`: Annule la modification d'un todo modifié
-`removeItem`: Supprime un todo en 'matchant' son id
-`removeCompletedItems`: Supprime tous les todos qui ont {completed: true}, donc les todos terminés
-`toggleComplete`: Permet de cocher ou de décocher un todo
-`toggleAll`: Permet de cocher ou de décocher tous les todos
-`_updateCount`: Permet de compter le nombre de todos
-`_filter`: Filtre les todos selon leur statut (active, completed)
-`_updateFilterState`: Modifie l'url en fonction du filtre cliqué
+- `setView`: Détermine la vue en fonction de l'état choisi
+- `showAll`: Affiche tous les todos
+- `showActive`: Affiche les todos qui ont pour caractéristique {completed: false}, donc les todos actifs.
+- `showCompleted`: Inversement, avec {completed: true}
+- `addItem`: Permet d'ajouter un todo, si celui-ci n'est pas vide
+- `editItem`: Permet de modifier l'intitulé d'un todo
+- `editItemSave`: Ré-enregistre le nouveau todo modifié
+- `editItemCancel`: Annule la modification d'un todo modifié
+- `removeItem`: Supprime un todo en 'matchant' son id
+- `removeCompletedItems`: Supprime tous les todos qui ont {completed: true}, donc les todos terminés
+- `toggleComplete`: Permet de cocher ou de décocher un todo
+- `toggleAll`: Permet de cocher ou de décocher tous les todos
+- `_updateCount`: Permet de compter le nombre de todos
+- `_filter`: Filtre les todos selon leur statut (active, completed)
+- `_updateFilterState`: Modifie l'url en fonction du filtre cliqué
 
 ### helpers.js
 ### model.js
