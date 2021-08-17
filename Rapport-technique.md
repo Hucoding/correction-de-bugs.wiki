@@ -4,7 +4,7 @@ L'application à été conçue avec l'architecture MVC (Modèle vue contrôleur)
 
 Dans notre cas le modèle fait référence à l'accès au données (dans notre cas c'est le localStorage) la vue correspond au squelette et au design de la page, et le contrôleur à la logique de l'application.
 
-### Schéma : 
+### Schéma 
 ![schéma mvc](https://miro.medium.com/max/4800/1*-y_ywZ-ar30yVOQz93lrSg.png)
 
 _Source : developpez.com_
