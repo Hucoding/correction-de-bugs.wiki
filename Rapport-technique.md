@@ -62,7 +62,10 @@ nous attribuons le nom par défaut de l'application via la variable todo : `var 
 Dans le cas présent on parle des vues et donc des onglets `All` `Active` et `Completed` de l'application
 
 ### controller.js
-Ce fichier regroupe toutes les différentes actions possibles de l'utilisateur sur les tâches qu'il vas ajouté où qu'il à déjà ajouté : (ajouter, modifier, supprimer, filtrer).
+Ce fichier et avant tout un intermédiaire entre le model et la vue.
+Mise en forme des données provenant de `model.js` et affichage de ces données dans l'app via le fichier `view.js`.
+
+Il regroupe toutes les différentes actions possibles de l'utilisateur sur les tâches qu'il vas ajouté où qu'il à déjà ajouté : (ajouter, modifier, supprimer, filtrer).
 
 - `setView`: Chargement et initialisation de la vue en fonction de l'état sélectionner par l'utilisateur.
 - `showAll`: Affichage de l'ensemble des tâches.
