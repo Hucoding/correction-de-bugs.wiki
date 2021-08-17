@@ -107,7 +107,11 @@ Création ou récupération de la base de donnée `localStorage`.
 - `drop`: Suppression de tous les éléments enregistrés dans la base.
 
 ### template.js
+Création d'un template HTML par défaut pour chaque tâche.
 
+- `show`: Injection des informations dans le template HTML.
+- `itemCounter`: Compte le nombre de tâches dans la liste.
+- `clearCompletedButton`: Affiche ou n'affiche pas le bouton `Clear completed` en fonction du status de 'la' où des tâche(s).
 
 ### view.js
 
