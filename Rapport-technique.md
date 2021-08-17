@@ -64,7 +64,7 @@ Dans le cas présent on parle des vues et donc des onglets `All` `Active` et `Co
 ### controller.js
 Ce fichier regroupe toutes les différentes actions possibles de l'utilisateur sur les tâches qu'il vas ajouté où qu'il à déjà ajouté : (ajouter, modifier, supprimer).
 
-- `setView`: Affichage de la vue en fonction de l'état sélectionner par l'utilisateur.
+- `setView`: Chargement et initialisation de la vue en fonction de l'état sélectionner par l'utilisateur.
 - `showAll`: Affichage de l'ensemble des tâches.
 - `showActive`: Affichage des tâches qui ont pour paramètre `{completed: false}`, soit les tâches actives.
 - `showCompleted`: Affichage des tâches qui ont pour paramètre `{completed: true}`, donc les tâches inactives.
