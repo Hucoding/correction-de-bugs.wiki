@@ -76,8 +76,8 @@ Dans le cas présent on parle des vues et donc des onglets `All` `Active` et `Co
 - `toggleComplete`: Coche ou décoche une tâche.
 - `toggleAll`: Coche ou de décoche toutes les tâches.
 - `_updateCount`: Compte le nombre total de tâches.
-- `_filter`: Filtrage des tâches selon leur état (active, completed)
-- `_updateFilterState`: Modifie l'url en fonction du filtre cliqué
+- `_filter`: Filtrage des tâches selon leur état (active où completed).
+- `_updateFilterState`: Modification de l'url en fonction du filtre sélectionné par l'utilisateur.
 
 ### helpers.js
 
