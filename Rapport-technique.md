@@ -47,6 +47,13 @@ Le langage dominant utilisé dans ce projet est le célèbre [Javascript](https:
 ## Documentation des fichiers du dossier principal **Js**
 
 ### app.js
+Ce fichier est le point de départ de l'application car c'est celui qui se charge en premier. 
+Il à pour rôle d'initialiser l'application, mais aussi de gérer la mise à jours de la vue.
+
+`function Todo(name){...} //Initialisation de l'application`
+
+`function setView(){...} //Gère le chargement de la vue`
+
 ### controller.js
 ### helpers.js
 ### model.js
