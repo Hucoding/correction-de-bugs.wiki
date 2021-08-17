@@ -50,15 +50,13 @@ Le langage dominant utilisé dans ce projet est le célèbre [Javascript](https:
 Ce fichier est le point de départ de l'application car c'est celui qui se charge en premier. 
 Il à pour rôle d'initialiser l'application, mais aussi de gérer la mise à jours de la vue.
 
-`function Todo(name) { //Initialisation de l'application
+`function Todo(name) {...} //Initialisation de l'application`
 
-  this.storage = new app.Store(name);
-  this.model = new app.Model(this.storage);
-  this.template = new app.Template();
-  this.view = new app.View(this.template);
-  this.controller = new app.Controller(this.model, this.view);
-
-}`
+`this.storage = new app.Store(name);
+ this.model = new app.Model(this.storage);
+ this.template = new app.Template();
+ this.view = new app.View(this.template);
+ this.controller = new app.Controller(this.model, this.view);`
 
 Dans cette fonction `Todo()` vous remarquerez que chaque fonctions principal des différents fichiers du dossier Js sont appelés.
 
