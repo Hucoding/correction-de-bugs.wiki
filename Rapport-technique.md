@@ -85,6 +85,7 @@ Il regroupe toutes les différentes actions possibles de l'utilisateur sur les t
 
 ### helpers.js
 
+Ce fichier est un fichier d'aide
 
 ### model.js
 
