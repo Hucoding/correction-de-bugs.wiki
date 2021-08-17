@@ -72,7 +72,7 @@ Dans le cas présent on parle des vues et donc des onglets `All` `Active` et `Co
 - `editItemSave`: Gère l'enregistrement d'une tâche modifiée.
 - `editItemCancel`: Gère l'annulation d'une modification d'une tâche modifiée.
 - `removeItem`: Gère la suppression d'une tâche par son ID. La tâche est donc retirée du `DOM` ainsi que du `localStorage`
-- `removeCompletedItems`: Supprime tous les todos qui ont {completed: true}, donc les todos terminés
+- `removeCompletedItems`: Supprime toutes les tâches qui ont pour paramètre `{completed: true}`, ce sont donc les tâches qui sont classées comme terminée.
 - `toggleComplete`: Permet de cocher ou de décocher un todo
 - `toggleAll`: Permet de cocher ou de décocher tous les todos
 - `_updateCount`: Permet de compter le nombre de todos
