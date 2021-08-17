@@ -63,15 +63,15 @@ Dans le cas présent on parle des vues et donc des onglets `All` `Active` et `Co
 
 ### controller.js
 
-- `setView`: Affichage de la vue en fonction de l'état sélectionner par l'utilisateur
-- `showAll`: Affichage de l'ensemble des tâches
+- `setView`: Affichage de la vue en fonction de l'état sélectionner par l'utilisateur.
+- `showAll`: Affichage de l'ensemble des tâches.
 - `showActive`: Affichage des tâches qui ont pour paramètre `{completed: false}`, soit les tâches actives.
 - `showCompleted`: Affichage des tâches qui ont pour paramètre `{completed: true}`, donc les tâches inactives.
-- `addItem`: Permet d'ajouter un todo, si celui-ci n'est pas vide
-- `editItem`: Permet de modifier l'intitulé d'un todo
-- `editItemSave`: Ré-enregistre le nouveau todo modifié
-- `editItemCancel`: Annule la modification d'un todo modifié
-- `removeItem`: Supprime un todo en 'matchant' son id
+- `addItem`: Ajout d'une tâche, seulement si celle-ci n'est pas vide.
+- `editItem`: Gère la modification de l'intitulé d'une tâche.
+- `editItemSave`: Gère l'enregistrement d'une tâche modifiée.
+- `editItemCancel`: Gère l'annulation d'une modification d'une tâche modifiée.
+- `removeItem`: Gère la suppression d'une tâche par son ID. La tâche est donc retirée du `DOM` ainsi que du `localStorage`
 - `removeCompletedItems`: Supprime tous les todos qui ont {completed: true}, donc les todos terminés
 - `toggleComplete`: Permet de cocher ou de décocher un todo
 - `toggleAll`: Permet de cocher ou de décocher tous les todos
