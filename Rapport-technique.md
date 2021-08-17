@@ -11,7 +11,7 @@ _Source : developpez.com_
 
 ## Langage & Frameworks 
 
-Le langage dominant utilisé dans ce projet est le célèbre Javascript. En terme de Framework nous utilisons [Jasmine](https://jasmine.github.io/) pour effectuer l'ensemble de nos test unitaires.
+Le langage dominant utilisé dans ce projet est le célèbre [Javascript](https://developer.mozilla.org/fr/docs/Web/JavaScript). En terme de Framework nous utilisons [Jasmine](https://jasmine.github.io/) pour effectuer l'ensemble de nos test unitaires.
 
 ![Jasmine logo](https://media.onlinecoursebay.com/2019/03/05005054/1117068_6df2_4-750x405.jpg)
 
