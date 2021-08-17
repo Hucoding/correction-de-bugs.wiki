@@ -1,1 +1,3 @@
-Welcome to the correction-de-bugs wiki!
+## Architecture
+
+L'application à été conçue avec l'architecture MVC (Modèle vue contrôleur). 
