@@ -1,9 +1,13 @@
 ## Contexte : 
 Vous venez d'intégrer une petite équipe qui pense que tous les problèmes du monde viennent du fait que les gens ne sont pas assez organisés et qu'un peu de focus pourrait tout changer ! C'est pourquoi ils ont créé ce qu'ils appellent la meilleur application "to-do list" du monde. L'idée elle-même est très bien mais le code derrière n'est pas au top ! Ils vous ont sollicité pour ajouter des tests et régler quelques bugs dans le code.
 
-## Changements apportés : 
+## Changements à apportés : 
 
 Dans ce projet il était en effet demander de reprendre certaines parties du code afin de corriger les différents bugs présents. 
 
 Nous devions également apporter de nouveaux tests, nous pourrons également voir l'importance de ces tests avant une éventuelle mise en production.  
+
+
+
+
 
