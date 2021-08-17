@@ -122,7 +122,7 @@ Création d'un template HTML par défaut pour chaque tâche.
 
 Ce fichier permets l'affichage des éléments par rapports au fichier `template.js` ainsi que des données récupérées via le fichier `controller.js` qui elles mêmes sont lues par le fichier `model.js`.
 
-- `View.prototype.render` : en fonction des paramètres envoyés, lance la fonction attribuée.
+- `View.prototype.render` : Lancement d'une méthode en fonction des paramètres envoyés.
 
 - `showEntries` : permet d'afficher les todos.
 - `removeItem` : permet d'enlever un todo.
