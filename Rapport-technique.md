@@ -31,7 +31,7 @@ Le langage dominant utilisé dans ce projet est le célèbre [Javascript](https:
    - SpecRunner.html
 - index.html (Page d'acceuil, lu par le navigateur de l'utilisateur)
 
-## Installation
+## Installation du projet
 
 1) Deux solutions s'offre à vous :
       - Vous pouvez cloner le fichier directement via ce lien : [https://github.com/Hucoding/correction-de-bugs.git](https://github.com/Hucoding/correction-de-bugs.git)
