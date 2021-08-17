@@ -95,7 +95,7 @@ Ce fichier permets de gérer les tâches dans le `localStorage` notamment pour l
 - `update`: Mettre à jour une tâche.
 - `remove`: Supprimer une tâche du stockage.
 - `removeAll`: Supprimer toutes les tâches du stockage.
-- `getCount`: Compte toutes les tâches en fonction de leur status.
+- `getCount`: Compte toutes les tâches en fonction de leur status (active ou completed).
 
 ### store.js
 
