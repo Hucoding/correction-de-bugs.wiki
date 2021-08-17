@@ -99,6 +99,11 @@ Ce fichier permets de gérer les tâches dans le `localStorage` notamment pour l
 
 ### store.js
 Création ou récupération de la base de donnée `localStorage`
+- `find`: Permet de trouver un todo dans la base de données
+- `findAll`: Permet de récupérer tous les todos de la base de données
+- `save`: Sauvegarde un todo ou le met à jour
+- `remove`: Permet de retirer un todo du stockage
+- `drop`: Vide complètement toute la base, aucun moyen de la récupérer
 
 ### template.js
 
