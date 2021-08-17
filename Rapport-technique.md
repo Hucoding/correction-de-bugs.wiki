@@ -11,4 +11,23 @@ _Source : developpez.com_
 
 ## Organisation des fichiers
 
-``
+- Js 
+   -  app.js
+   -  controller.js
+   -  helpers.js
+   -  model.js
+   -  store.js
+   -  template.js
+   -  view.js
+- node_modules 
+- test 
+   - ControllerSpec.js
+   - SpecRunner.html
+
+
+
+
+
+
+
+
