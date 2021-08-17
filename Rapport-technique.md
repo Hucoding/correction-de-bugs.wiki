@@ -63,7 +63,7 @@ Dans le cas présent on parle des vues et donc des onglets `All` `Active` et `Co
 
 ### controller.js
 
-- `setView`: Détermine la vue en fonction de l'état choisi
+- `setView`: Détermine la vue en fonction de l'état choisi 
 - `showAll`: Affiche tous les todos
 - `showActive`: Affiche les todos qui ont pour caractéristique {completed: false}, donc les todos actifs.
 - `showCompleted`: Inversement, avec {completed: true}
@@ -80,7 +80,16 @@ Dans le cas présent on parle des vues et donc des onglets `All` `Active` et `Co
 - `_updateFilterState`: Modifie l'url en fonction du filtre cliqué
 
 ### helpers.js
+
+
 ### model.js
+
+
 ### store.js
+
+
 ### template.js
+
+
 ### view.js
+
