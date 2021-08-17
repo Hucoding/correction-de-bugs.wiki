@@ -47,6 +47,7 @@ Le langage dominant utilisé dans ce projet est le célèbre [Javascript](https:
 ## Documentation des fichiers du dossier principal **Js**
 
 ### app.js
+
 Ce fichier est le point de départ de l'application car c'est celui qui se charge en premier. 
 Il à pour rôle d'initialiser l'application, mais aussi de gérer la mise à jours de la vue.
 
@@ -62,6 +63,7 @@ nous attribuons le nom par défaut de l'application via la variable todo : `var 
 Dans le cas présent on parle des vues et donc des onglets `All` `Active` et `Completed` de l'application
 
 ### controller.js
+
 Ce fichier et avant tout un intermédiaire entre le model et la vue.
 Mise en forme des données provenant de `model.js` et affichage de ces données dans l'app via le fichier `view.js`.
 
@@ -88,6 +90,7 @@ Il regroupe toutes les différentes actions possibles de l'utilisateur sur les t
 Ce fichier est un fichier d'aide
 
 ### model.js
+
 Ce fichier permets de gérer les tâches dans le `localStorage` notamment pour la création, récupération et mise à jours des données.
 
 - `create`: Création d'une tâche via un `model`.
@@ -98,6 +101,7 @@ Ce fichier permets de gérer les tâches dans le `localStorage` notamment pour l
 - `getCount`: Compte toutes les tâches en fonction de leur status (active ou completed).
 
 ### store.js
+
 Création ou récupération de la base de donnée `localStorage`.
 
 - `find`: Récupère une tâche dans la base de données.
@@ -107,6 +111,7 @@ Création ou récupération de la base de donnée `localStorage`.
 - `drop`: Suppression de tous les éléments enregistrés dans la base.
 
 ### template.js
+
 Création d'un template HTML par défaut pour chaque tâche.
 
 - `show`: Injection des informations dans le template HTML.
@@ -114,6 +119,7 @@ Création d'un template HTML par défaut pour chaque tâche.
 - `clearCompletedButton`: Affiche ou n'affiche pas le bouton `Clear completed` en fonction du status de 'la' où des tâche(s).
 
 ### view.js
+
 Ce fichier permets l'affichage des éléments par rapports au fichier `template.js` ainsi que des données récupérées via le fichier `controller.js` qui elles mêmes sont lues par le fichier `model.js`.
 
 
