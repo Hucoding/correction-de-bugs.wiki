@@ -44,3 +44,5 @@ Le langage dominant utilisé dans ce projet est le célèbre [Javascript](https:
 3) cliquez sur `index.html` pour ouvrir le projet dans votre navigateur.
 
 
+## Détails des fichiers du dossier principal **Js**
+
