@@ -12,7 +12,7 @@ Voici les principales fonctionnalités de l'application :
 ## Créer une tâche
 Pour créer une tâche vous devez cliquer sur le champs principal "_What needs to be done ?_", dés lors que le champs est en surbrillance vous pouvez ajouter du text. 
 
-![créer une tâche](https://github.com/Hucoding/correction-de-bugs/blob/master/Capture%20d%E2%80%99e%CC%81cran%202021-08-18%20a%CC%80%2014.43.04.png)
+![créer une tâche](https://github.com/Hucoding/correction-de-bugs/blob/master/01.png)
 
 Ensuite n'avez plus qu'à valider votre saisie en cliquant sur la touche **Entrée** de votre clavier.
 
