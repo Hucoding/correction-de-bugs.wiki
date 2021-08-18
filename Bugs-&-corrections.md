@@ -2,7 +2,7 @@
 
 ## 1. Controller.js : Faute de frappe.
 
-erreur de frappe concernant à la ligne 95 du fichier "controller.js".
+erreur de frappe concernant à la ligne 95 du [fichier "controller.js".](https://github.com/Hucoding/correction-de-bugs/blob/master/js/controller.js)
 
 `Controller.prototype.adddItem = function (title) {` ===> `Controller.prototype.addItem = function (title) {`
 
