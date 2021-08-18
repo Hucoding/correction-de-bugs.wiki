@@ -51,5 +51,5 @@ Si vous voulez annuler l'action vous pouvez re-cliquer sur cette même flèche q
 
 **_All_** : Affiche l'ensemble de vos tâches toutes confondues.
 
-
+![](https://github.com/Hucoding/correction-de-bugs/blob/master/07.png)
 
