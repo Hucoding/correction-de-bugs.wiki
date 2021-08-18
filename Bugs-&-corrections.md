@@ -16,3 +16,6 @@ Code complet de la solution (lignes 106 à 142) du [fichier "store.js"](https://
 
 Après vérifications et recherche j'ai constaté que le fichier appeler ligne 248 du fichier base.js du dossier => todomvc-common est inexistant J'ai donc supprimer cette ligne.
 
+## 4. index.html : Flèche gauche du champs de saisie non fonctionnel.
+
+Un id est manquant sur la flèche id="toggle-all" au niveau du fichier index.html à la ligne : 16
