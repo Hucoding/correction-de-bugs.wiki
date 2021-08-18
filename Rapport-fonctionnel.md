@@ -16,6 +16,8 @@ Pour créer une tâche vous devez cliquer sur le champs principal "_What needs t
 
 Ensuite n'avez plus qu'à valider votre saisie en cliquant sur la touche **Entrée** de votre clavier.
 
+![](https://github.com/Hucoding/correction-de-bugs/blob/master/02.png)
+
 ## Supprimer une tâche
 
 ## Modifier une tâche
