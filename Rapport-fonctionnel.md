@@ -10,7 +10,9 @@ Voici les principales fonctionnalités de l'application :
 - Filtrer les tâches par rapport à leur statut
 
 ## Créer une tâche
-Pour créer une tâche vous devez cliquer sur le champs principal "What needs to be done ?", dés lors que le champs est en surbrillance vous n'avez plus qu'à valider votre saisie en cliquant sur la touche **Entrée** de votre clavier.
+Pour créer une tâche vous devez cliquer sur le champs principal "_What needs to be done ?_", dés lors que le champs est en surbrillance vous pouvez ajouter du text. 
+
+Ensuite n'avez plus qu'à valider votre saisie en cliquant sur la touche **Entrée** de votre clavier.
 
 ## Supprimer une tâche
 
