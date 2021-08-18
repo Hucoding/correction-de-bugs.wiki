@@ -12,3 +12,7 @@ en effet nous remarquons que le code qui gère les ids des items ne fait aucunes
 
 Code complet de la solution (lignes 106 à 142) du [fichier "store.js"](https://github.com/Hucoding/correction-de-bugs/blob/master/js/store.js)
 
+## 3. base.js : Message dans la console.
+
+Après vérifications et recherche j'ai constaté que le fichier appeler ligne 248 du fichier base.js du dossier => todomvc-common est inexistant J'ai donc supprimer cette ligne.
+
