@@ -20,6 +20,10 @@ Ensuite n'avez plus qu'à valider votre saisie en cliquant sur la touche **Entr�
 
 ## Supprimer une tâche
 
+Si vous souhaitez supprimer une tache de la liste, vous devez cliquer sur la ❌ qui se trouve à droite de la tâche à supprimer.
+
+![](https://github.com/Hucoding/correction-de-bugs/blob/master/03.png)
+
 ## Modifier une tâche
 
 ## Changer le statut d'une tâche
