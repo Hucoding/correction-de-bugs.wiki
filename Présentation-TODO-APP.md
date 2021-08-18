@@ -13,10 +13,11 @@ En dernière partie nous analyserons le projet afin de déterminé les possibili
 ## Sommaire 
 
 La documentation du projet se découpe en plusieurs parties :
-- le rapport non technique 
-- le rapport technique
+- Le rapport non technique 
+- Le rapport technique
 - Les modifications 
-- l'audit
+- Test unitaires
+- L'audit
 
 
 
