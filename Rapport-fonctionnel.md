@@ -7,4 +7,5 @@ Voici les principales fonctionnalités de l'application :
 - Supprimer une tâche
 - Modifier une tâche
 - Changer le statut d'une tâche
-- 
+- Filtrer les tâches par rapport à leur statut
+
