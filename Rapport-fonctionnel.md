@@ -26,6 +26,10 @@ Si vous souhaitez supprimer une tache de la liste, vous devez cliquer sur la ❌
 
 ## Modifier une tâche
 
+Pour modifier une tâche, vous devez simplement faire un double clique sur le texte et vous pourrez modifier le texte.
+
+![](https://github.com/Hucoding/correction-de-bugs/blob/master/04.png)
+
 ## Changer le statut d'une tâche
 
 ## Filtrer les tâches par rapport à leur statut 
