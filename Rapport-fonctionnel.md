@@ -30,7 +30,12 @@ Pour modifier une tâche, vous devez simplement faire un double clique sur le te
 
 ![](https://github.com/Hucoding/correction-de-bugs/blob/master/04.png)
 
-## Changer le statut d'une tâche
+## Changer le statut d'une tâche en terminé
+
+Pour changer le statut d'une tâche en terminé vous devez simplement cocher la tâche pour la passé en statut "**Completed**". Lorsque que vous effectuez cette action vous placer automatiquement cette tâche en "terminé".
+
+Vous pouvez également sélectionner l'ensemble de ces tâches en "terminé" en sélectionnant directement la flèche à gauche du champs de remplissage principal. Celles-ci seront donc placées en statut "**Completed**". Si vous voulez annuler l'action vous pouvez re-cliquer sur cette même flèche qui les re-passera de nouveau en statut "**Active**"
+
 
 ## Filtrer les tâches par rapport à leur statut 
 
