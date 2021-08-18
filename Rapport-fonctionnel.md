@@ -9,3 +9,15 @@ Voici les principales fonctionnalités de l'application :
 - Changer le statut d'une tâche
 - Filtrer les tâches par rapport à leur statut
 
+## Créer une tâche
+
+## Supprimer une tâche
+
+## Modifier une tâche
+
+## Changer le statut d'une tâche
+
+## Filtrer les tâches par rapport à leur statut 
+
+
+
