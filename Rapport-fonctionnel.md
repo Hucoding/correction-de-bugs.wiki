@@ -4,7 +4,7 @@ Le fonctionnement de cette application de **todo-list** ("liste de tâches" en f
 
 Voici les principales fonctionnalités de l'application :
 - [Créer une tâche](https://github.com/Hucoding/correction-de-bugs/wiki/Rapport-fonctionnel#cr%C3%A9er-une-t%C3%A2che)
-- Supprimer une tâche
+- [Supprimer une tâche](https://github.com/Hucoding/correction-de-bugs/wiki/Rapport-fonctionnel#supprimer-une-t%C3%A2che)
 - Modifier une tâche
 - Changer le statut d'une tâche
 - Filtrer les tâches par rapport à leur statut
