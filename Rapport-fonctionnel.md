@@ -7,7 +7,7 @@ Voici les principales fonctionnalités de l'application :
 - [Supprimer une tâche](https://github.com/Hucoding/correction-de-bugs/wiki/Rapport-fonctionnel#supprimer-une-t%C3%A2che)
 - [Modifier une tâche](https://github.com/Hucoding/correction-de-bugs/wiki/Rapport-fonctionnel#modifier-une-t%C3%A2che)
 - [Changer le statut d'une tâche](https://github.com/Hucoding/correction-de-bugs/wiki/Rapport-fonctionnel#changer-le-statut-dune-t%C3%A2che-en-termin%C3%A9)
-- Filtrer les tâches par rapport à leur statut
+- [Filtrer les tâches par rapport à leur statut](https://github.com/Hucoding/correction-de-bugs/wiki/Rapport-fonctionnel#filtrer-les-t%C3%A2ches-par-rapport-%C3%A0-leur-statut)
 
 ## Créer une tâche
 Pour créer une tâche vous devez cliquer sur le champs principal "_What needs to be done ?_", dés lors que le champs est en surbrillance vous pouvez ajouter du text. 
