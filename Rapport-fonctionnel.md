@@ -1,4 +1,10 @@
 ## Comment l'application fonctionne ?
 
-Le fonctionnement de cette application de todo-list ("liste de tâches" en français) est simple dans son ensemble. L'application est directement accessible depuis n'importe quel navigateur web, l'utilisateur peut créer sa liste de tâches assez facilement sans forcément s'enregistrer via un formulaire.
+Le fonctionnement de cette application de **todo-list** ("liste de tâches" en français) est simple dans son ensemble. L'application est directement accessible depuis n'importe quel navigateur web, l'utilisateur peut créer sa liste de tâches assez facilement sans forcément s'enregistrer via un formulaire.
 
+Voici les principales fonctionnalités de l'application :
+- Créer une tâche
+- Supprimer une tâche
+- Modifier une tâche
+- Changer le statut d'une tâche
+- 
