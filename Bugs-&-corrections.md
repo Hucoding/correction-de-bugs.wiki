@@ -10,7 +10,7 @@ erreur de frappe concernant à la ligne 95 du fichier.
 
 en effet nous remarquons que le code qui gère les ids des items ne fait aucunes vérifications et se contente uniquement de générer des ids aléatoires. (lignes 84 à 89). Pour régler ce problème nous vérifions dans le tableau "todos" si l'id est existant si c'est le cas alors nous passons la variable "idIsUsed" à "true". Et tant que cette variable est vrai nous générons un nouvel id différent.
 
-`		if (id) {
+`if (id) {
 			for (var i = 0; i < todos.length; i++) {
 				if (todos[i].id === id) {
 					for (var key in updateData) {
