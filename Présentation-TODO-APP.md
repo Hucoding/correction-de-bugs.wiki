@@ -13,11 +13,10 @@ En dernière partie nous analyserons le projet afin de déterminé les possibili
 ## Sommaire 
 
 La documentation du projet se découpe en plusieurs parties :
-- Le rapport non technique 
-- Le rapport technique
-- Les modifications 
-- Test unitaires
-- L'audit
+- [Le rapport fonctionnel](https://github.com/Hucoding/correction-de-bugs/wiki/Rapport-fonctionnel)
+- [Le rapport technique](https://github.com/Hucoding/correction-de-bugs/wiki/Rapport-technique)
+- [Test unitaires](https://github.com/Hucoding/correction-de-bugs/wiki/Test-unitaires)
+- [L'audit](https://github.com/Hucoding/correction-de-bugs/wiki/Audit)
 
 
 
