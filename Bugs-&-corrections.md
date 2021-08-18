@@ -2,7 +2,7 @@
 
 ## 1. Controller.js : Faute de frappe.
 
-erreur de frappe concernant à la ligne 95 du fichier.
+erreur de frappe concernant à la ligne 95 du fichier "controller.js".
 
 `Controller.prototype.adddItem = function (title) {` ===> `Controller.prototype.addItem = function (title) {`
 
