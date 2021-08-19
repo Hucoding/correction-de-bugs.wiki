@@ -4,3 +4,6 @@ Afin de réaliser cette analyse plusieurs outils on été utilisé notamment [Ch
 
 Pour cet audit notre application de todo-list sera en confrontation avec l'appli concurrente [Todolistme](http://todolistme.net/)
 
+## Vitesse de chargement 
+
+## Les axes d'améliorations
