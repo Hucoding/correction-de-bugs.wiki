@@ -2,3 +2,5 @@ L'audit vas nous permettre de déterminer plusieurs aspect techniques de notre a
 
 Afin de réaliser cette analyse plusieurs outils on été utilisé notamment [Chrome Devtools](https://developer.chrome.com/docs/devtools/) ainsi que [Dareboost](https://www.dareboost.com/fr) et [GTMetrix](https://gtmetrix.com/) pour analyser la vitesse de chargement.
 
+Pour cet audit notre application de todo-list sera en confrontation avec l'appli concurrente [Todolistme](http://todolistme.net/)
+
