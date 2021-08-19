@@ -1,1 +1,3 @@
-audit
+L'audit vas nous permettre de déterminer plusieurs aspect techniques de notre application. Il met notamment en lumière les problème concernant les fichiers qui pourraient être long à charger, et les axes d'améliorations de l'application.
+
+Afin de réaliser cette analyse plusieurs outils on été utilisé notamment [Chrome Devtools](https://developer.chrome.com/docs/devtools/) ainsi que [Dareboost](https://www.dareboost.com/fr) et [GTMetrix](https://gtmetrix.com/) pour analyser la vitesse de chargement.
