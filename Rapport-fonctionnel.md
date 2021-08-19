@@ -22,25 +22,25 @@ Ensuite n'avez plus qu'à valider votre saisie en cliquant sur la touche **Entr�
 
 Si vous souhaitez supprimer une tache de la liste, vous devez cliquer sur la ❌ qui se trouve à droite de la tâche à supprimer.
 
-![](https://github.com/Hucoding/correction-de-bugs/blob/master/03.png)
+![](https://github.com/Hucoding/correction-de-bugs/blob/master/assets/wiki/03.png)
 
 ## Modifier une tâche
 
 Pour modifier une tâche, vous devez simplement faire un double clique sur le texte et vous pourrez le modifier. Pour valider les modifications vous avez juste à cliquer sur la touche **Entrée** de votre clavier où cliquer en dehors du champs de modification.
 
-![](https://github.com/Hucoding/correction-de-bugs/blob/master/04.png)
+![](https://github.com/Hucoding/correction-de-bugs/blob/master/assets/wiki/04.png)
 
 ## Changer le statut d'une tâche en terminé
 
 Pour changer le statut d'une tâche en terminé vous devez simplement cocher la tâche pour la passé en statut "**Completed**". Lorsque que vous effectuez cette action vous placer automatiquement cette tâche en "terminé".
 
-![](https://github.com/Hucoding/correction-de-bugs/blob/master/05.png)
+![](https://github.com/Hucoding/correction-de-bugs/blob/master/assets/wiki/05.png)
 
 Vous pouvez également sélectionner l'ensemble de ces tâches en "terminé" en sélectionnant directement la flèche à gauche du champs de remplissage principal. Celles-ci seront donc placées en statut "**Completed**". 
 
 Si vous voulez annuler l'action vous pouvez re-cliquer sur cette même flèche qui les re-passera de nouveau en statut "**Active**"
 
-![](https://github.com/Hucoding/correction-de-bugs/blob/master/06.png)
+![](https://github.com/Hucoding/correction-de-bugs/blob/master/assets/wiki/06.png)
 
 
 ## Filtrer les tâches par rapport à leur statut 
@@ -51,5 +51,5 @@ Si vous voulez annuler l'action vous pouvez re-cliquer sur cette même flèche q
 
 **_All_** : Affiche l'ensemble de vos tâches toutes confondues.
 
-![](https://github.com/Hucoding/correction-de-bugs/blob/master/07.png)
+![](https://github.com/Hucoding/correction-de-bugs/blob/master/assets/wiki/07.png)
 
