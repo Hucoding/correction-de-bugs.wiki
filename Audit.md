@@ -6,4 +6,13 @@ Pour cet audit notre application de todo-list sera en confrontation avec l'appli
 
 ## Vitesse de chargement 
 
+D'après les différents test que j'ai pu effectuer avec les outils cités ci-dessus en effet le site concurrent todolistme est plus long à charger en comparaison avec notre application qui est plus légère : 
+
+
+
+Outil utilisé : Chrome DevTools
+
+
+
 ## Les axes d'améliorations
+
