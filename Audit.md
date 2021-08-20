@@ -10,12 +10,10 @@ D'après les différents test que j'ai pu effectuer avec les outils cités ci-de
 
 ![comparaison_chargement](https://github.com/Hucoding/correction-de-bugs/blob/master/assets/wiki/comparaison_temps_de_chargement.png)
 
-_Outil utilisé : Dareboost_
-
-
 ![legende](https://github.com/Hucoding/correction-de-bugs/blob/master/assets/wiki/legende.png)
 
 ![comparaison_docs](https://github.com/Hucoding/correction-de-bugs/blob/master/assets/wiki/comparaison_docs.png)
+
 _Outil utilisé : Dareboost_
 
 
