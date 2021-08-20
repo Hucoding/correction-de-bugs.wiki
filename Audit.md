@@ -8,6 +8,12 @@ Pour cet audit notre application de todo-list sera en confrontation avec l'appli
 
 D'après les différents test que j'ai pu effectuer avec les outils cités ci-dessus en effet le site concurrent todolistme est plus long à charger en comparaison avec notre application qui est plus légère : 
 
+![comparaison_chargement](https://github.com/Hucoding/correction-de-bugs/blob/master/assets/wiki/comparaison_temps_de_chargement.png)
+
+Outil utilisé : Dareboost
+
+
+
 **Todoapp:**
 
 ![todoapp_devtools](https://github.com/Hucoding/correction-de-bugs/blob/master/assets/wiki/todoapp_devtools.png)
@@ -18,10 +24,6 @@ D'après les différents test que j'ai pu effectuer avec les outils cités ci-de
 
 Outil utilisé : Chrome DevTools
 
-
-![comparaison_chargement](https://github.com/Hucoding/correction-de-bugs/blob/master/assets/wiki/comparaison_temps_de_chargement.png)
-
-Outil utilisé : Dareboost
 
 
 
