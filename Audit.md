@@ -16,6 +16,10 @@ D'après les différents test que j'ai pu effectuer avec les outils cités ci-de
 
 _Outil utilisé : Dareboost_
 
+Les résultats de ces premiers test mets en évidence que le site todolistme est plus long à charger que notre todoapp.
+
+soit **0.6s** pour notre application contre **4.0s** pour l'application coucurrente.
+
 
 
 
