@@ -9,9 +9,11 @@ Pour cet audit notre application de todo-list sera en confrontation avec l'appli
 D'après les différents test que j'ai pu effectuer avec les outils cités ci-dessus en effet le site concurrent todolistme est plus long à charger en comparaison avec notre application qui est plus légère : 
 
 **Todoapp:**
+
 ![todoapp_devtools](https://github.com/Hucoding/correction-de-bugs/blob/master/assets/wiki/todoapp_devtools.png)
 
 **Todolistme:**
+
 ![todolistme_devtools](https://github.com/Hucoding/correction-de-bugs/blob/master/assets/wiki/todolistme_devtools.png)
 
 Outil utilisé : Chrome DevTools
