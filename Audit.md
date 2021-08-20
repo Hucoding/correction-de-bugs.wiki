@@ -19,6 +19,11 @@ D'après les différents test que j'ai pu effectuer avec les outils cités ci-de
 Outil utilisé : Chrome DevTools
 
 
+![comparaison temps de chargement](https://github.com/Hucoding/correction-de-bugs/blob/master/assets/wiki/comparaison_temps_de_chargement.png
+
+Outil utilisé : Dareboost
+
+
 
 ## Les axes d'améliorations
 
