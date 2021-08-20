@@ -11,7 +11,8 @@ D'après les différents test que j'ai pu effectuer avec les outils cités ci-de
 **Todoapp:**
 [](https://github.com/Hucoding/correction-de-bugs/blob/master/assets/wiki/todoapp_devtools.png)
 
-
+**Todolistme:**
+[](https://github.com/Hucoding/correction-de-bugs/blob/master/assets/wiki/todolistme_devtools.png)
 
 Outil utilisé : Chrome DevTools
 
