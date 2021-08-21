@@ -37,6 +37,8 @@ _Outil utilisé : Dareboost_
 
 _Outil utilisé : Chrome DevTools_
 
+En effet ces résultats semble logiques étant donné que le site todolistme diffuse de la publicité mais utilise également d'autres services comme : Facebook, Twitter, jquery, Jquery-UI, Google Ads, Google Analytics 
+
 
 
 
