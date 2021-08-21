@@ -4,7 +4,7 @@ Afin de réaliser cette analyse plusieurs outils on été utilisé notamment [Ch
 
 Pour cet audit notre application de todo-list sera en confrontation avec l'appli concurrente [Todolistme](http://todolistme.net/)
 
-## Vitesse de chargement 
+## Vitesse de chargement, fichiers et requêtes
 
 D'après les différents test que j'ai pu effectuer avec les outils cités ci-dessus en effet le site concurrent todolistme est plus long à charger en comparaison avec notre application qui est plus légère : 
 
