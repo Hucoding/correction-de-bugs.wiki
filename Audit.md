@@ -28,9 +28,11 @@ En effet comme le démontre l'analyse de chrome Devtools et de l'outils Dareboos
 _Outil utilisé : Dareboost_
 
 **Todoapp :**
+
 ![chromedevtoolsanalyse](https://github.com/Hucoding/correction-de-bugs/blob/master/assets/wiki/todoapp_devtools.png)
 
 **Todolistme :**
+
 ![chromedevtoolsanalyse](https://github.com/Hucoding/correction-de-bugs/blob/master/assets/wiki/todolistme_devtools.png)
 
 _Outil utilisé : Chrome DevTools_
