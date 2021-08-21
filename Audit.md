@@ -17,7 +17,7 @@ Les résultats de ces premiers test mets en évidence que le site todolistme est
 
 Soit **0.6s** pour notre application contre **4.0s** pour l'application coucurrente.
 
-**Fichiers : **
+**Fichiers :**
 
 En effet comme le démontre l'analyse de chrome Devtools et de l'outils Dareboost cela est d'une part dû au nombre de scripts utilisés. Plus important dans l'application todolistme que dans la notre. 
 
