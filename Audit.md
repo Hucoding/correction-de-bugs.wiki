@@ -10,15 +10,21 @@ D'après les différents test que j'ai pu effectuer avec les outils cités ci-de
 
 ![comparaison_chargement](https://github.com/Hucoding/correction-de-bugs/blob/master/assets/wiki/comparaison_temps_de_chargement.png)
 
-![legende](https://github.com/Hucoding/correction-de-bugs/blob/master/assets/wiki/legende.png)
-
-![comparaison_docs](https://github.com/Hucoding/correction-de-bugs/blob/master/assets/wiki/comparaison_docs.png)
 
 _Outil utilisé : Dareboost_
 
 Les résultats de ces premiers test mets en évidence que le site todolistme est plus long à charger que notre todoapp.
 
 Soit **0.6s** pour notre application contre **4.0s** pour l'application coucurrente.
+
+En effet comme le démontre l'analyse de chrome Devtools et de l'outils Dareboost cela est d'une part dû au nombre de scripts utilisés. Plus important dans l'application todolistme que dans la notre. 
+
+![legende](https://github.com/Hucoding/correction-de-bugs/blob/master/assets/wiki/legende.png)
+
+![comparaison_docs](https://github.com/Hucoding/correction-de-bugs/blob/master/assets/wiki/comparaison_docs.png)
+
+_Outil utilisé : Dareboost_
+
 
 
 
