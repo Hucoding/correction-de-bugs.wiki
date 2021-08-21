@@ -20,7 +20,6 @@ Les résultats de ces premiers test mets en évidence que le site todolistme est
 
 Soit **0.6s** pour notre application contre **4.0s** pour l'application coucurrente.
 
-Cela est dû à plusieurs choses notamment aux scripts qui sont moins nombreux sur notre application que sur l'application conccurente
 
 
 
@@ -35,5 +34,9 @@ Notre application est en effet plus rapide à charger que l'application concurre
 - ajouter la date de création automatiquement sur chaque tâche
 - Filtrer les tâches par date
 - Intégrer le drag n'drop sur les tâches pour les déplacer plus facilement
+
+D'un point de vue plus technique voici les améliorations qu'il faudrait apporter à l'application pour optimisé au maximum le code et les temps de chargement de l'application : 
+
+
 
 
