@@ -41,6 +41,13 @@ En effet ces résultats semble plutôt logiques étant donné que le site todoli
 
 ### - Requêtes :
 
+**Todoapp :**
+
+![chromedevtoolsrequetes](https://github.com/Hucoding/correction-de-bugs/blob/master/assets/wiki/requetes_todoapp.png)
+
+**Todolistme :**
+
+![chromedevtoolsrequetes](https://github.com/Hucoding/correction-de-bugs/blob/master/assets/wiki/requetes_todolistme.png)
 
 ## Les axes d'améliorations
 
