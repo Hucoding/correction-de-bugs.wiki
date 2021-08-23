@@ -18,7 +18,7 @@ Un message dans la console à notamment attiré mon attention :
 
 `Miss the info bar ? Run TodoMVC from a server to avoid a cross-origin error.`
 
-Après vérifications et recherche j'ai constaté que le fichier appeler ligne 248 du fichier base.js du dossier => todomvc-common est inexistant J'ai donc décider de supprimer cette ligne.
+Après vérifications et recherche j'ai constaté que le fichier appeler ligne 248 du fichier base.js du dossier => todomvc-common est inexistant J'ai donc décider de commenter cette ligne.
 
 ## 4. index.html : Flèche gauche du champs de saisie non fonctionnel.
 
