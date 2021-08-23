@@ -41,17 +41,16 @@ En effet ces résultats semble plutôt logiques étant donné que le site todoli
 
 ### - Requêtes :
 
-**Todoapp :**
+**Todoapp (13 Requêtes)**
 
 ![chromedevtoolsrequetes](https://github.com/Hucoding/correction-de-bugs/blob/master/assets/wiki/requetes_todoapp.png)
 
-**Todolistme :**
+**Todolistme (113 Requêtes)**
 
 ![chromedevtoolsrequetes](https://github.com/Hucoding/correction-de-bugs/blob/master/assets/wiki/requetes_todolistme.png)
 
 
-
-En effet nous remarquons qu'il y'a un nombre considérables de requêtes effectuer pour l'application Todolistme que pour notre Todoapp. Cela est dû à plusieurs choses, notamment : 
+En effet nous remarquons qu'il y'a un nombre considérables de requêtes effectuer pour l'application Todolistme que pour notre Todoapp. Cela est dû à plusieurs choses, notamment aux nombre important d'images 
 
 
 ## Les axes d'améliorations
