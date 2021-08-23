@@ -70,10 +70,11 @@ Notre application est en effet plus rapide à charger que l'application concurre
 
 D'un point de vue plus technique voici les améliorations qu'il faudrait apporter à l'application pour optimisé au maximum le code et les temps de chargement de l'application : 
 
-- Renforcer la sécurité du site en y ajoutant un certificat SSL pour avoir une connexion `HTTPS`
-- Minifier le code de l'application
-- Editer un fichier `robot.txt` 
-- Ajouter une balise `meta` description pour améliorer le référencement naturel du site `<meta name="description" content="description de la page">`
+- Renforcer la sécurité du site en y ajoutant un certificat SSL pour avoir une connexion `HTTPS`.
+- Minifier le code de l'application.
+- Améliorer l'aspect responsive du site en utilisant les médias queries.
+- Editer un fichier `robot.txt`.
+- Ajouter une balise `meta` description pour améliorer le référencement naturel du site `<meta name="description" content="description de la page">`.
 
 
 
