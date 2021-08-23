@@ -49,6 +49,8 @@ En effet ces résultats semble plutôt logiques étant donné que le site todoli
 
 ![chromedevtoolsrequetes](https://github.com/Hucoding/correction-de-bugs/blob/master/assets/wiki/requetes_todolistme.png)
 
+**Images qui pourraient être remplacées :**
+
 ![](https://github.com/Hucoding/correction-de-bugs/blob/master/assets/wiki/imgs_icons_1.png)
 ![](https://github.com/Hucoding/correction-de-bugs/blob/master/assets/wiki/imgs_icons_2.png)
 
