@@ -15,7 +15,7 @@ Code complet de la solution (lignes 106 à 142) du [fichier "store.js"](https://
 ## 3. base.js : Message dans la console.
 
 Un message dans la console à notamment attiré mon attention : 
-_« Miss the info bar ? Run TodoMVC from a server to avoid a cross-origin error.»_
+`Miss the info bar ? Run TodoMVC from a server to avoid a cross-origin error.`
 
 Après vérifications et recherche j'ai constaté que le fichier appeler ligne 248 du fichier base.js du dossier => todomvc-common est inexistant J'ai donc décider de supprimer cette ligne.
 
