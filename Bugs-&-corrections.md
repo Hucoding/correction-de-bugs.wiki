@@ -22,7 +22,7 @@ Un message dans la console à notamment attiré mon attention :
 
 ![ligne 248](https://github.com/Hucoding/correction-de-bugs/blob/master/assets/wiki/base_js_248.png)
 
-Après vérifications et recherche j'ai constaté que le fichier appeler ligne 248 du fichier base.js du dossier => todomvc-common est inexistant J'ai donc décider de commenter cette ligne.
+Après vérifications et recherche j'ai constaté que le fichier appeler ligne 248 du fichier base.js du dossier => `node_modules/todomvc-common` est inexistant J'ai donc décider de commenter cette ligne.
 
 ## 4. index.html : Flèche gauche du champs de saisie non fonctionnel.
 
