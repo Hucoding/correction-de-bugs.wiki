@@ -50,7 +50,8 @@ En effet ces résultats semble plutôt logiques étant donné que le site todoli
 ![chromedevtoolsrequetes](https://github.com/Hucoding/correction-de-bugs/blob/master/assets/wiki/requetes_todolistme.png)
 
 
-En effet nous remarquons qu'il y'a un nombre considérables de requêtes effectuer pour l'application Todolistme que pour notre Todoapp. Cela est dû à plusieurs choses, notamment aux nombre important d'images, ces images sont pour la plupart des icons qui aurait pu être remplacer par des icons issue de [FontAwesome](https://fontawesome.com/v5.15/icons?d=gallery&p=2) où [Material icons](https://fonts.google.com/icons)
+
+En effet nous remarquons qu'il y'a un nombre considérables de requêtes effectuer pour l'application Todolistme que pour notre Todoapp. Cela est dû à plusieurs choses, notamment aux nombre important d'images, comme nous pouvons le constater aux travers des photos ci-dessus, ces images sont pour la plupart des icons qui aurait pu être remplacer par des icons issue de [FontAwesome](https://fontawesome.com/v5.15/icons?d=gallery&p=2) où [Material icons](https://fonts.google.com/icons)
 
 
 ## Les axes d'améliorations
