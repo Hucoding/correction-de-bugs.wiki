@@ -49,6 +49,11 @@ En effet ces résultats semble plutôt logiques étant donné que le site todoli
 
 ![chromedevtoolsrequetes](https://github.com/Hucoding/correction-de-bugs/blob/master/assets/wiki/requetes_todolistme.png)
 
+
+
+En effet nous remarquons qu'il y'a un nombre considérables de requêtes effectuer pour l'application Todolistme que pour notre Todoapp. Cela est dû à plusieurs choses, notamment : 
+
+
 ## Les axes d'améliorations
 
 Notre application est en effet plus rapide à charger que l'application concurrente. Mais elle pourrait devenir bien meilleure en y ajoutant d'autres fonctionnalités qui pourrait faire la différence : 
