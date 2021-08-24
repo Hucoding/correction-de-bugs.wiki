@@ -1,3 +1,5 @@
+Du code non tester risque à tout moment une régression.
+
 Les tests sont présents dans le fichier [test/ControllerSpec.js](https://github.com/Hucoding/correction-de-bugs/blob/master/test/ControllerSpec.js). 
 
 **9** de tests unitaires on été réalisés dans ce fichier.
