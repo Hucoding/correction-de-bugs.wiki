@@ -28,4 +28,4 @@ Après vérifications et recherche j'ai constaté que le fichier appeler ligne 2
 
 ## 4. index.html : Flèche gauche du champs de saisie non fonctionnel.
 
-Un id est manquant sur la flèche `id="toggle-all"` au niveau du fichier [index.html](https://github.com/Hucoding/correction-de-bugs/blob/master/index.html) à la ligne : 16
+Un id est manquant sur la flèche `id="toggle-all"` au niveau du fichier [index.html](https://github.com/Hucoding/correction-de-bugs/blob/master/index.html) à la ligne : 18
