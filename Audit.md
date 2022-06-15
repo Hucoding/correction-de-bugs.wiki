@@ -1,4 +1,4 @@
-L'audit vas nous permettre de déterminer plusieurs aspect techniques de notre application. Il met notamment en lumière les problème de chargement avec une vue sur les fichiers pouvant ralentir le site, et les axes d'améliorations de l'application.
+L'audit vas nous permettre de déterminer plusieurs aspect techniques de notre application. Il met notamment en lumière les problèmes de chargement avec une vue sur les fichiers pouvant ralentir le site, et les axes d'améliorations de l'application.
 
 Afin de réaliser cette analyse plusieurs outils on été utilisé notamment [Chrome Devtools](https://developer.chrome.com/docs/devtools/) ainsi que [Dareboost](https://www.dareboost.com/fr) pour analyser la vitesse de chargement.
 
