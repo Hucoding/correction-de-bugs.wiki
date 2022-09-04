@@ -1,8 +1,8 @@
-Du code non tester risque à tout moment une régression.
+Du code non-tester risque à tout moment une régression.
 
 Les tests sont présents dans le fichier [test/ControllerSpec.js](https://github.com/Hucoding/correction-de-bugs/blob/master/test/ControllerSpec.js). 
 
-**9** de tests unitaires on été réalisés dans ce fichier.
+**9** de tests unitaires ont été réalisés dans ce fichier.
 
    - le premier test vérifie si les todos sont bien affichées (lignes 61 à 74)
    - Ce test vérifie si les tâches "actives" s'affichent correctement (lignes 96 à 110)
