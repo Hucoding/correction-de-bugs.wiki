@@ -1,8 +1,8 @@
 ## Architecture
 
-L'application à été conçue avec l'architecture MVC (Modèle vue contrôleur). Son fonctionnement est simple, le contrôleur va demander au modèle les données, les analyser, puis prendre des décisions et renvoyer le texte à afficher à la vue.
+L'application a été conçue avec l'architecture MVC (Modèle vue contrôleur). Son fonctionnement est simple, le contrôleur va demander au modèle les données, les analyser, puis prendre des décisions et renvoyer le texte à afficher à la vue.
 
-Le modèle fait référence à l'accès aux données (dans notre cas c'est le localStorage), la vue correspond au squelette et au design de la page, et le contrôleur à la logique de l'application.
+Le modèle fait référence à l'accès aux données (dans notre cas, c'est le localStorage), la vue correspond au squelette et au design de la page, et le contrôleur à la logique de l'application.
 
 ### Schéma 
 ![schéma mvc](https://miro.medium.com/max/4800/1*-y_ywZ-ar30yVOQz93lrSg.png)
@@ -11,7 +11,7 @@ _Source : developpez.com_
 
 ## Langage & Frameworks 
 
-Le langage dominant utilisé dans ce projet est le célèbre [Javascript](https://developer.mozilla.org/fr/docs/Web/JavaScript). En terme de Framework nous utilisons [Jasmine](https://jasmine.github.io/) pour effectuer l'ensemble de nos test unitaires.
+Le langage dominant utilisé dans ce projet est le célèbre [Javascript](https://developer.mozilla.org/fr/docs/Web/JavaScript). En termes de Framework, nous utilisons [Jasmine](https://jasmine.github.io/) pour effectuer l'ensemble de nos tests unitaires.
 
 ![Jasmine logo](https://media.onlinecoursebay.com/2019/03/05005054/1117068_6df2_4-750x405.jpg)
 
@@ -26,10 +26,10 @@ Le langage dominant utilisé dans ce projet est le célèbre [Javascript](https:
    -  template.js
    -  view.js
 - node_modules (Ce dossier contient l'ensemble des librairies et frameworks)
-- test (Comme son nom l'indique c'est ici que se trouve l'ensemble des tests unitaires gérer par le framework jasmine)
+- test (Comme son nom l'indique, c'est ici que se trouve l'ensemble des tests unitaires géré par le framework jasmine)
    - ControllerSpec.js
    - SpecRunner.html
-- index.html (Page d'acceuil, lu par le navigateur de l'utilisateur)
+- index.html (Page d'accueil, lu par le navigateur de l'utilisateur)
 
 ## Installation du projet
 
@@ -48,28 +48,28 @@ Le langage dominant utilisé dans ce projet est le célèbre [Javascript](https:
 
 ### app.js
 
-Ce fichier est le point de départ de l'application car c'est celui qui se charge en premier. 
-Il à pour rôle d'initialiser l'application, mais aussi de gérer la mise à jours de la vue.
+Ce fichier est le point de départ de l'application, car c'est celui qui se charge en premier. 
+Il à pour rôle d'initialiser l'application, mais aussi de gérer la mise à jour de la vue.
 
 `function Todo(name) {...} //Initialisation de l'application`
 
-Dans cette fonction `Todo()` vous remarquerez que chaque fonctions principal des différents fichiers du dossier Js sont appelés.
+Dans cette fonction `Todo()` vous remarquerez que chaque fonction principale des différents fichiers du dossier Js sont appelés.
 
-nous attribuons le nom par défaut de l'application via la variable todo : `var todo = new Todo('todos-vanillajs');`
+Nous attribuons le nom par défaut de l'application via la variable todo : `var todo = new Todo('todos-vanillajs');`
 
 
 `function setView(){...} //Gère le chargement de la vue`
 
-Dans le cas présent on parle des vues et donc des onglets `All` `Active` et `Completed` de l'application
+Dans le cas présent, on parle des vues et donc des onglets `All` `Active` et `Completed` de l'application
 
 ### controller.js
 
 Ce fichier et avant tout un intermédiaire entre le model et la vue.
 Mise en forme des données provenant de `model.js` et affichage de ces données dans l'app via le fichier `view.js`.
 
-Il regroupe toutes les différentes actions possibles de l'utilisateur sur les tâches qu'il vas ajouté où qu'il à déjà ajouté : (ajouter, modifier, supprimer, filtrer).
+Il regroupe toutes les différentes actions possibles de l'utilisateur sur les tâches qu'il va ajouter où qu'il a déjà ajouté : (ajouter, modifier, supprimer, filtrer).
 
-- `setView`: Chargement et initialisation de la vue en fonction de l'état sélectionner par l'utilisateur.
+- `setView`: Chargement et initialisation de la vue en fonction de l'état sélectionné par l'utilisateur.
 - `showAll`: Affichage de l'ensemble des tâches.
 - `showActive`: Affichage des tâches qui ont pour paramètre `{completed: false}`, soit les tâches actives.
 - `showCompleted`: Affichage des tâches qui ont pour paramètre `{completed: true}`, donc les tâches inactives.
@@ -80,10 +80,10 @@ Il regroupe toutes les différentes actions possibles de l'utilisateur sur les t
 - `removeItem`: Gère la suppression d'une tâche par son ID. La tâche est donc retirée du `DOM` ainsi que du `localStorage`
 - `removeCompletedItems`: Supprime toutes les tâches qui ont pour paramètre `{completed: true}`, ce sont donc les tâches qui sont classées comme terminée.
 - `toggleComplete`: Coche ou décoche une tâche.
-- `toggleAll`: Coche ou de décoche toutes les tâches.
+- `toggleAll`: Coche ou de décocher toutes les tâches.
 - `_updateCount`: Compte le nombre total de tâches.
 - `_filter`: Filtrage des tâches selon leur état (active où completed).
-- `_updateFilterState`: Modification de l'url en fonction du filtre sélectionné par l'utilisateur.
+- `_updateFilterState`: Modification de l'URL en fonction du filtre sélectionné par l'utilisateur.
 
 ### helpers.js
 
@@ -125,9 +125,9 @@ Ce fichier permets l'affichage des éléments par rapports au fichier `template.
 - `View.prototype.render` : Lancement d'une méthode en fonction des paramètres envoyés.
 - `showEntries` : Affichage d'une tâche.
 - `removeItem` : Suppression d'une tâche.
-- `updateElementCount` : Mise à jours du nombre de tâche.
-- `clearCompletedButton` : Affiche où non le bouton Clear completed.
-- `contentBlockVisibility` : Affiche où non le "footer" de la todolist (Qu'il y ai des tâches inscrite ou non)
+- `updateElementCount` : Mises à jour du nombre de tâches.
+- `clearCompletedButton` : Affiche ou non le bouton Clear completed.
+- `contentBlockVisibility` : Affiche ou non le "footer" de la todolist (Qu'il y ait des tâches inscrites ou non)
 - `toggleAll` : Prends tous les éléments.
 - `setFilter` : Permet de switch l'affichage des filtres.
 - `clearNewTodo` : Retire le texte du nouveau todo-list.
