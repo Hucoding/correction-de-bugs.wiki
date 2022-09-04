@@ -10,11 +10,11 @@ Voici les principales fonctionnalités de l'application :
 - [Filtrer les tâches par rapport à leur statut](https://github.com/Hucoding/correction-de-bugs/wiki/Rapport-fonctionnel#filtrer-les-t%C3%A2ches-par-rapport-%C3%A0-leur-statut)
 
 ## Créer une tâche
-Pour créer une tâche vous devez cliquer sur le champs principal "_What needs to be done ?_", dés lors que le champs est en surbrillance vous pouvez ajouter du text. 
+Pour créer une tâche, vous devez cliquer sur le champ principal "_What needs to be done ?_", dès lors que le champ est en surbrillance, vous pouvez ajouter du text. 
 
-![créer une tâche](https://github.com/Hucoding/correction-de-bugs/blob/master/assets/wiki/01.png)
+![Créer une tâche](https://github.com/Hucoding/correction-de-bugs/blob/master/assets/wiki/01.png)
 
-Ensuite n'avez plus qu'à valider votre saisie en cliquant sur la touche **Entrée** de votre clavier.
+Ensuite, n'avez plus qu'à valider votre saisie en cliquant sur la touche **Entrée** de votre clavier.
 
 ![](https://github.com/Hucoding/correction-de-bugs/blob/master/assets/wiki/02.png)
 
@@ -26,19 +26,19 @@ Si vous souhaitez supprimer une tache de la liste, vous devez cliquer sur la ❌
 
 ## Modifier une tâche
 
-Pour modifier une tâche, vous devez simplement faire un double clique sur le texte et vous pourrez le modifier. Pour valider les modifications vous avez juste à cliquer sur la touche **Entrée** de votre clavier où cliquer en dehors du champs de modification.
+Pour modifier une tâche, vous devez simplement faire un double-clique sur le texte et vous pourrez le modifier. Pour valider les modifications, vous avez juste à cliquer sur la touche **Entrée** de votre clavier où cliquer en dehors du champ de modification.
 
 ![](https://github.com/Hucoding/correction-de-bugs/blob/master/assets/wiki/04.png)
 
 ## Changer le statut d'une tâche en terminé
 
-Pour changer le statut d'une tâche en terminé vous devez simplement cocher la tâche pour la passé en statut "**Completed**". Lorsque que vous effectuez cette action vous placer automatiquement cette tâche en "terminé".
+Pour changer le statut d'une tâche en terminé, vous devez simplement cocher la tâche pour la passée en statut "**Completed**". Lorsque que vous effectuez cette action, vous placez automatiquement cette tâche en "terminé".
 
 ![](https://github.com/Hucoding/correction-de-bugs/blob/master/assets/wiki/05.png)
 
-Vous pouvez également sélectionner l'ensemble de ces tâches en "terminé" en sélectionnant directement la flèche à gauche du champs de remplissage principal. Celles-ci seront donc placées en statut "**Completed**". 
+Vous pouvez également sélectionner l'ensemble de ces tâches en "terminé" en sélectionnant directement la flèche à gauche du champ de remplissage principal. Celles-ci seront donc placées en statut "**Completed**". 
 
-Si vous voulez annuler l'action vous pouvez re-cliquer sur cette même flèche qui les re-passera de nouveau en statut "**Active**"
+Si vous voulez annuler l'action, vous pouvez re-cliquer sur cette même flèche qui les re-passera de nouveau en statut "**Active**"
 
 ![](https://github.com/Hucoding/correction-de-bugs/blob/master/assets/wiki/06.png)
 
@@ -47,7 +47,7 @@ Si vous voulez annuler l'action vous pouvez re-cliquer sur cette même flèche q
 
 **_Active_** : Affiche toutes les tâches à effectuer.
 
-**_Completed_** : Affiche uniquement les tâches que vous avez terminés.
+**_Completed_** : Affiche uniquement les tâches que vous avez terminées.
 
 **_All_** : Affiche l'ensemble de vos tâches toutes confondues.
 
